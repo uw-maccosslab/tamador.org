@@ -16,7 +16,7 @@ Publications from the TaMADOR consortium supported by:
 
 ![Publications per Year]({{ '/assets/images/publication-metrics.png' | relative_url }})
 
-*Last updated: November 07, 2026 — 57 peer-reviewed publications and 5 preprints awaiting peer review*
+*Last updated: November 28, 2026 — 58 peer-reviewed publications and 5 preprints awaiting peer review*
 
 ---
 
@@ -99,6 +99,16 @@ Publications from the TaMADOR consortium supported by:
   <div class="publication-links">
     <a href="https://pubmed.ncbi.nlm.nih.gov/42007652/"><span class="visually-hidden">A Targeted LC-MS/MS Assay of a Health Surveillance Panel and Its Application to Chronic Kidney Disease: </span>PubMed</a>
     <a href="https://doi.org/10.1021/acs.jproteome.5c00817"><span class="visually-hidden">A Targeted LC-MS/MS Assay of a Health Surveillance Panel and Its Application to Chronic Kidney Disease: </span>DOI</a>
+  </div>
+</li>
+
+<li class="publication-item">
+  <div class="publication-title">A Multiplexed Quantitative Analysis of Germline Single Amino Acid Variants by Targeted Proteomics in Nondepleted Human Plasma</div>
+  <div class="publication-authors">Dakup PP, Lin TT, Sarkar S, Schepmoes AM, Fillmore TL, Shi T, Qian WJ, Jacobs JM, Consortium AC</div>
+  <div class="publication-journal">Journal of proteome research, 2026</div>
+  <div class="publication-links">
+    <a href="https://pubmed.ncbi.nlm.nih.gov/41887668/"><span class="visually-hidden">A Multiplexed Quantitative Analysis of Germline Single Amino Acid Variants by Targeted Proteomics in Nondepleted Human Plasma: </span>PubMed</a>
+    <a href="https://doi.org/10.1021/acs.jproteome.5c00928"><span class="visually-hidden">A Multiplexed Quantitative Analysis of Germline Single Amino Acid Variants by Targeted Proteomics in Nondepleted Human Plasma: </span>DOI</a>
   </div>
 </li>
 
