@@ -87,6 +87,17 @@ SUPERSEDED_PREPRINTS = {
     '42244555': '42918136',
 }
 
+# Author names that PubMed records wrongly. Map PMID -> {name as the script
+# renders it from PubMed: corrected name}. Remove an entry once PubMed fixes the
+# record, since the correction then no longer matches anything.
+AUTHOR_CORRECTIONS = {
+    # 'A Multiplexed Quantitative Analysis of Germline Single Amino Acid
+    # Variants by Targeted Proteomics in Nondepleted Human Plasma' (J Proteome
+    # Res 2026). PubMed stores the A2CPS (Acute to Chronic Pain Signatures)
+    # Consortium as a person, LastName 'Consortium' and ForeName 'A Cps'.
+    '41887668': {'Consortium AC': 'A2CPS Consortium'},
+}
+
 
 def grant_core_number(grant):
     """Extract the core grant number (e.g. 'DK137097' from 'U01 DK137097').
@@ -208,7 +219,8 @@ def parse_pubmed_xml(xml_text):
                 if initials is not None:
                     name += ' ' + initials.text
                 authors.append(name)
-        pub['authors'] = ', '.join(authors)
+        corrections = AUTHOR_CORRECTIONS.get(pub['pmid'], {})
+        pub['authors'] = ', '.join(corrections.get(a, a) for a in authors)
 
         # Get journal
         journal = article.find('.//Journal/Title')

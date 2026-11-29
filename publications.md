@@ -104,7 +104,7 @@ Publications from the TaMADOR consortium supported by:
 
 <li class="publication-item">
   <div class="publication-title">A Multiplexed Quantitative Analysis of Germline Single Amino Acid Variants by Targeted Proteomics in Nondepleted Human Plasma</div>
-  <div class="publication-authors">Dakup PP, Lin TT, Sarkar S, Schepmoes AM, Fillmore TL, Shi T, Qian WJ, Jacobs JM, Consortium AC</div>
+  <div class="publication-authors">Dakup PP, Lin TT, Sarkar S, Schepmoes AM, Fillmore TL, Shi T, Qian WJ, Jacobs JM, A2CPS Consortium</div>
   <div class="publication-journal">Journal of proteome research, 2026</div>
   <div class="publication-links">
     <a href="https://pubmed.ncbi.nlm.nih.gov/41887668/"><span class="visually-hidden">A Multiplexed Quantitative Analysis of Germline Single Amino Acid Variants by Targeted Proteomics in Nondepleted Human Plasma: </span>PubMed</a>
