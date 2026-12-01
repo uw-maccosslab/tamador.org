@@ -16,7 +16,7 @@ Publications from the TaMADOR consortium supported by:
 
 ![Publications per Year]({{ '/assets/images/publication-metrics.png' | relative_url }})
 
-*Last updated: November 28, 2026 — 58 peer-reviewed publications and 5 preprints awaiting peer review*
+*Last updated: December 01, 2026 — 58 peer-reviewed publications and 5 preprints awaiting peer review*
 
 ---
 
