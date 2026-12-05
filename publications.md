@@ -16,11 +16,41 @@ Publications from the TaMADOR consortium supported by:
 
 ![Publications per Year]({{ '/assets/images/publication-metrics.png' | relative_url }})
 
-*Last updated: December 01, 2026 — 58 peer-reviewed publications and 5 preprints awaiting peer review*
+*Last updated: December 04, 2026 — 60 peer-reviewed publications and 6 preprints awaiting peer review*
 
 ---
 
 <ul class="publication-list">
+
+<li class="publication-item">
+  <div class="publication-title">Single-islet proteomics maps pseudo-temporal islet immune responses and altered beta cell states in presymptomatic type 1 diabetes</div>
+  <div class="publication-authors">Kelly SS, Sarkar S, Williams SM, Fu AD, Butterworth EA, Sagendorf TJ, Nierves LA, Kwon Y, Li X, Petyuk VA, Fulcher JM, Chen J, Nakayasu ES, Atkinson MA, Kulkarni RN, Mathews CE, Zhu Y, Campbell-Thompson M, Qian WJ</div>
+  <div class="publication-journal">Diabetologia, 2026</div>
+  <div class="publication-links">
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43123309/"><span class="visually-hidden">Single-islet proteomics maps pseudo-temporal islet immune responses and altered beta cell states in presymptomatic type 1 diabetes: </span>PubMed</a>
+    <a href="https://doi.org/10.1007/s00125-026-06934-9"><span class="visually-hidden">Single-islet proteomics maps pseudo-temporal islet immune responses and altered beta cell states in presymptomatic type 1 diabetes: </span>DOI</a>
+  </div>
+</li>
+
+<li class="publication-item">
+  <div class="publication-title">Serum Extracellular Vesicle Proteomics Reveals Distinct Phenotypic Signatures of Anti-IL-6 and Anti-IL-6R Immunotherapies</div>
+  <div class="publication-authors">Sniezek C, Plubell D, Vlajic K, Hoofnagle AN, Wu CC, Buckner JH, Schweppe DK, Speake C, MacCoss MJ</div>
+  <div class="publication-journal">Journal of proteome research, 2026</div>
+  <div class="publication-links">
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43125402/"><span class="visually-hidden">Serum Extracellular Vesicle Proteomics Reveals Distinct Phenotypic Signatures of Anti-IL-6 and Anti-IL-6R Immunotherapies: </span>PubMed</a>
+    <a href="https://doi.org/10.1021/acs.jproteome.6c00288"><span class="visually-hidden">Serum Extracellular Vesicle Proteomics Reveals Distinct Phenotypic Signatures of Anti-IL-6 and Anti-IL-6R Immunotherapies: </span>DOI</a>
+  </div>
+</li>
+
+<li class="publication-item">
+  <div class="publication-title">Plasma Obesity Biomarkers Associated with Body Mass Index at Pre-Surgery Baseline in the A2CPS Cohort</div>
+  <div class="publication-authors">Call DH, Qian TW, Bramer LM, Ansari B, Taub MA, Frey-Law LA, Olivier M, Qian WJ, Dakup PP, Jacobs JM</div>
+  <div class="publication-journal">Research square, 2026 (preprint, not peer reviewed)</div>
+  <div class="publication-links">
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43100584/"><span class="visually-hidden">Plasma Obesity Biomarkers Associated with Body Mass Index at Pre-Surgery Baseline in the A2CPS Cohort: </span>PubMed</a>
+    <a href="https://doi.org/10.21203/rs.3.rs-11460731/v1"><span class="visually-hidden">Plasma Obesity Biomarkers Associated with Body Mass Index at Pre-Surgery Baseline in the A2CPS Cohort: </span>DOI</a>
+  </div>
+</li>
 
 <li class="publication-item">
   <div class="publication-title">Interlaboratory Comparison of a Glucagon and Oxyntomodulin Immuno-LC-MS/MS Assay: Implications for Diabetes Research</div>
