@@ -16,7 +16,7 @@ Publications from the TaMADOR consortium supported by:
 
 ![Publications per Year]({{ '/assets/images/publication-metrics.png' | relative_url }})
 
-*Last updated: December 04, 2026 — 60 peer-reviewed publications and 6 preprints awaiting peer review*
+*Last updated: December 18, 2026 — 60 peer-reviewed publications and 4 preprints awaiting peer review*
 
 ---
 
@@ -143,16 +143,6 @@ Publications from the TaMADOR consortium supported by:
 </li>
 
 <li class="publication-item">
-  <div class="publication-title">Serum proteomics reveals distinct phenotypic signatures to IL-6 blockade between two immunotherapies</div>
-  <div class="publication-authors">Sniezek C, Plubell D, Vlajic K, Hoofnagle A, Wu CC, Buckner JH, Schweppe D, Speake C, MacCoss MJ</div>
-  <div class="publication-journal">bioRxiv : the preprint server for biology, 2026 (preprint, not peer reviewed)</div>
-  <div class="publication-links">
-    <a href="https://pubmed.ncbi.nlm.nih.gov/41959136/"><span class="visually-hidden">Serum proteomics reveals distinct phenotypic signatures to IL-6 blockade between two immunotherapies: </span>PubMed</a>
-    <a href="https://doi.org/10.64898/2026.03.27.712461"><span class="visually-hidden">Serum proteomics reveals distinct phenotypic signatures to IL-6 blockade between two immunotherapies: </span>DOI</a>
-  </div>
-</li>
-
-<li class="publication-item">
   <div class="publication-title">Proteomic profiling of human omental and subcutaneous adipose tissue in individuals with a broad range of BMI</div>
   <div class="publication-authors">Zelter A, Wen YW, Riffle M, Czuba LC, Yadav AS, Zhu J, Snyder JM, Maurais A, LaFrance J, Khandelwal S, Chen JY, Williams E, Parr Z, Kim D, Rubinow KB, MacCoss MJ, Isoherranen N</div>
   <div class="publication-journal">Scientific data, 2026</div>
@@ -189,16 +179,6 @@ Publications from the TaMADOR consortium supported by:
   <div class="publication-links">
     <a href="https://pubmed.ncbi.nlm.nih.gov/40802520/"><span class="visually-hidden">The current status of serum insulin measurements and the need for standardization: </span>PubMed</a>
     <a href="https://doi.org/10.1515/cclm-2025-0552"><span class="visually-hidden">The current status of serum insulin measurements and the need for standardization: </span>DOI</a>
-  </div>
-</li>
-
-<li class="publication-item">
-  <div class="publication-title">Single-Islet Proteomics Maps Pseudo-Temporal Islet Immune Responses and Dysfunction in Stage 1 Type 1 Diabetes</div>
-  <div class="publication-authors">Kelly S, Sarkar S, Williams SM, Fu AD, Butterworth EA, Sagendorf TJ, Nierves LA, Kwon Y, Li X, Petyuk VA, Chen J, Nakayasu ES, Atkinson MA, Kulkarni RN, Mathews CE, Zhu Y, Campbell-Thompson M, Qian WJ</div>
-  <div class="publication-journal">bioRxiv : the preprint server for biology, 2025 (preprint, not peer reviewed)</div>
-  <div class="publication-links">
-    <a href="https://pubmed.ncbi.nlm.nih.gov/41292817/"><span class="visually-hidden">Single-Islet Proteomics Maps Pseudo-Temporal Islet Immune Responses and Dysfunction in Stage 1 Type 1 Diabetes: </span>PubMed</a>
-    <a href="https://doi.org/10.1101/2025.11.10.687674"><span class="visually-hidden">Single-Islet Proteomics Maps Pseudo-Temporal Islet Immune Responses and Dysfunction in Stage 1 Type 1 Diabetes: </span>DOI</a>
   </div>
 </li>
 
